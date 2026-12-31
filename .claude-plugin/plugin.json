@@ -1,0 +1,19 @@
+{
+  "name": "readme-duet",
+  "description": "Writes a short README.md with pictures for people and a README-forAI.md with the facts for AI agents, and checks both.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MrHakan",
+    "url": "https://github.com/MrHakan"
+  },
+  "homepage": "https://github.com/MrHakan/readme-duet",
+  "repository": "https://github.com/MrHakan/readme-duet",
+  "license": "MIT",
+  "keywords": [
+    "readme",
+    "documentation",
+    "ai-agents",
+    "screenshots",
+    "markdown"
+  ]
+}

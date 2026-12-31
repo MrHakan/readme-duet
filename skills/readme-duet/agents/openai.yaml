@@ -1,0 +1,4 @@
+interface:
+  display_name: "README duet"
+  short_description: "One README for people, one for AI agents"
+  default_prompt: "Use $readme-duet to write README.md and README-forAI.md for this repository."

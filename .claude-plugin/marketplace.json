@@ -1,0 +1,14 @@
+{
+  "name": "readme-duet",
+  "owner": {
+    "name": "MrHakan"
+  },
+  "description": "The readme-duet skill by MrHakan",
+  "plugins": [
+    {
+      "name": "readme-duet",
+      "source": "./",
+      "description": "Writes a short README.md with pictures for people and a README-forAI.md with the facts for AI agents, and checks both."
+    }
+  ]
+}
