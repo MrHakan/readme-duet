@@ -28,7 +28,7 @@ MD_LINK = re.compile(
 REF_LINK = re.compile(r"^ {0,3}\[[^\]^][^\]]*\]:\s*(\S+)", re.M)
 HTML_TAG = re.compile(r"<(a|img|source|video)\b([^>]*)>", re.I)
 HTML_ATTR = re.compile(r"([\w-]+)\s*=\s*(?:\"([^\"]*)\"|'([^']*)')")
-CODE_SPAN = re.compile(r"(?<!`)(`+)(?!`)(.+?)(?<!`)\1(?!`)")
+CODE_SPAN = re.compile(r"(?<![`])([`]+)(?![`])(.+?)(?<![`])\1(?![`])")  # [`]: see "Traps" in README-forAI.md
 
 SECRETS = [
     ("a GitHub token", re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,})")),

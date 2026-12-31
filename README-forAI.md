@@ -57,6 +57,7 @@ There are no release files; installs come from `main`. For a new version, change
 - macOS and Windows ignore letter case in file names, GitHub does not. The checker therefore compares with the list from `git ls-files`, not with the disk.
 - A 403, 429 or timeout from a website is a warning, because sites block scripts. Only 404 and 410 are errors.
 - Paths in `README-forAI.md` that are not in the repository are a warning, because build results and paths on the user's computer are normal there.
+- `hermes skills install` scans the skill folder and blocks it on one finding of level HIGH. An exclamation mark right before a backtick counts as a hidden shell command, also inside a regular expression, so `CODE_SPAN` writes the backtick as a character class. The `git ls-files` call is listed as MEDIUM, which does not block.
 - Headings that contain badges or HTML entities can get a slightly different id on GitHub than in `anchors()`.
 
 ## Documentation style

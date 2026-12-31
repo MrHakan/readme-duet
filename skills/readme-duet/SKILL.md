@@ -4,7 +4,7 @@ description: Writes or refreshes a repository's README as two files - a short RE
 license: MIT
 metadata:
   author: MrHakan
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # README duet
