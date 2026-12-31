@@ -1,6 +1,6 @@
 # README for AI agents
 
-Read this before you change the repository. People should read [README.md](README.md).
+A map of this repository, so that you can open the right file without reading all of them. It holds facts, not instructions. People should read [README.md](README.md).
 
 ## Facts
 
@@ -23,6 +23,7 @@ Read this before you change the repository. People should read [README.md](READM
 | Task | Place |
 | --- | --- |
 | Section order and rules of the two READMEs | `SKILL.md`, steps 3 and 4 |
+| How `README-forAI.md` differs from an AGENTS.md | the box at the top of `README.md`, and `SKILL.md`, step 4 |
 | When agents pick the skill up | `description` in the front matter of `SKILL.md` |
 | Which paths, e-mails and tokens are reported | `SECRETS`, `HOME`, `HOME_OK`, `EMAIL_OK` in `check_readmes.py` |
 | How headings become link targets | `anchors()` in `check_readmes.py` |

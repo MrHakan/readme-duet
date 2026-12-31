@@ -1,10 +1,10 @@
 ---
 name: readme-duet
-description: Writes or refreshes a repository's README as two files - a short README.md with pictures for the people who use the project, and a dense README-forAI.md for the AI agents that work on its code. Use when asked to write, rewrite, shorten, update or improve a README, to add screenshots to one, or to document a repository for AI agents.
+description: Writes or refreshes a repository's README as two files - a short README.md with pictures for the people who use the project, and a dense README-forAI.md, a map for the AI agents that research the repository or work on its code. Use when asked to write, rewrite, shorten, update or improve a README, to add screenshots to one, or to document a repository for AI agents.
 license: MIT
 metadata:
   author: MrHakan
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # README duet
@@ -14,7 +14,7 @@ Write two files, because the two readers need different things:
 | File | Reader | Holds |
 | --- | --- | --- |
 | `README.md` | someone who wants to use the project | pictures, short plain sentences, a quick start |
-| `README-forAI.md` | an agent about to change the code | exact, searchable facts: paths, commands, rules, traps |
+| `README-forAI.md` | an agent that has a question about the repository or a change to make | a map: exact, searchable facts, so it opens the right file instead of all of them |
 
 - If the user asked for one of them, write only that one.
 - Keep the language of the existing README unless the user wants another. If there are translated copies (`README.tr.md`), update them too or name them in the report.
@@ -67,11 +67,21 @@ Rules:
 
 ## 4. Write README-forAI.md
 
-No introduction and no pictures. Use tables, lists and commands that can be copied. Start with one line that sends people to `README.md`, then write the sections this repository has something to say in:
+It is not a second `AGENTS.md`. That file gives orders and many agents load it in every session, so it has to stay short. This one is opened only when needed and says what is where. Say so at the top, because readers mix them up:
+
+```markdown
+# README for AI agents
+
+A map of this repository, so that you can open the right file without reading all of them. It holds facts, not instructions. People should read [README.md](README.md).
+```
+
+If the repository has an `AGENTS.md` or `CLAUDE.md`, add "Instructions are in [AGENTS.md](AGENTS.md)."
+
+No other introduction and no pictures. Use tables, lists and commands that can be copied. Write the sections this repository has something to say in:
 
 | Section | Holds |
 | --- | --- |
-| Facts | project, command and package names, languages and versions, default branch, CI |
+| Facts | what the project does and does not do, in a sentence or two; project, command and package names; languages and supported versions; license; default branch; CI |
 | Parts | each part: its code, the file it ships as, its guide |
 | Where to change what | task → files |
 | Generated files | files not to edit by hand, and the command that writes each one |

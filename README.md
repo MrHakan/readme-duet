@@ -10,9 +10,22 @@ A skill that makes your coding agent write both, and check them.
 
 </div>
 
+> **"Isn't that just `AGENTS.md`?"** No. `AGENTS.md` gives orders, `README-forAI.md` is a map.
+>
+> | | `AGENTS.md` | `README-forAI.md` |
+> | --- | --- | --- |
+> | Says | how to behave here: style, what to run, what not to touch | what is where: parts, task → file, generated files, traps |
+> | Is read | by many coding agents by themselves, at the start of every session | only when needed, through a link in the README |
+> | So it should be | short, because even a typo fix pays for every line | as complete as the project needs |
+> | Helps | agents working inside the repository | those too, and agents that only look at it from outside to answer a question |
+>
+> Without a map, an agent lists folders, searches, and opens files until it has a picture of the project. With one, it reads one file and opens only what the task needs. [Deadlock Modkit's map](https://github.com/MrHakan/deadlock-modkit/blob/403df3c181c39835a8af854970434cb8f4aced16/README-forAI.md) is about 1,150 words for a repository of over 400 files.
+>
+> The two work together: one line in `AGENTS.md` points to the map. **You don't need this** for a project of a few files, or if your `AGENTS.md` already does the job and is still short.
+
 ![The two READMEs of Deadlock Modkit side by side: pictures and three install steps for people, tables of files and facts for AI agents](docs/images/pair.png)
 
-People want to see what a project does and how to start it. An agent wants file paths, commands and the rules it must not break. One file for both gets too long for people and stays too vague for agents.
+People want to see what a project does and how to start it. An agent wants file paths, commands and the traps. One file for both gets too long for people and stays too vague for agents.
 
 ## Install
 
