@@ -6,7 +6,7 @@ Read this before you change the repository. People should read [README.md](READM
 
 - Project: README Duet, an agent skill in the [Agent Skills](https://agentskills.io/specification) format. The repository, the skill, the plugin and the marketplace are all called `readme-duet`.
 - Languages: Markdown and Python 3.9+ (standard library only).
-- Default branch: `main`. Every push to it and every pull request runs `.github/workflows/test.yml` on Ubuntu (Python 3.9) and Windows (latest Python 3).
+- Default branch: `main`. Every push to it and every pull request runs `.github/workflows/test.yml` on Ubuntu 24.04 (Python 3.9; newer images do not have it) and Windows (latest Python 3).
 
 ## Parts
 
